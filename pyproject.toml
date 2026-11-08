@@ -1,0 +1,10 @@
+[project]
+name = "reasoning-vs-trace-monitoring"
+version = "0.1.0"
+description = "Research on the value of visible reasoning for AI agent monitoring."
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+]
