@@ -1,0 +1,54 @@
+"""Metrics and figures for one agent and one set, in one command.
+
+Writes everything to results/analysis/<agent>/<set>/:
+    metrics.json                         every number, with intervals
+    flipped_runs_<monitor>_M3_to_M4.csv  the runs whose decision changed, with the monitor's saved explanations
+    figures/                             the SVG figures and index.html (open index.html in a browser)
+
+Run it after the agent's validation and test sets are scored by both monitors (results of the other
+operator are merged first with src/merge_results.py). For the trial it only checks that the code works
+on the scores; trial numbers are never results.
+
+Usage:
+    python src/analyze.py --agent claude-opus-4.6
+    python src/analyze.py --agent claude-opus-4.6 --eval-role trial --bootstrap 200
+"""
+from __future__ import annotations
+
+import argparse
+import subprocess
+import sys
+
+import common
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--agent", required=True)
+    ap.add_argument("--eval-role", default="test", choices=["test", "trial"],
+                    help="test for results; trial only checks the code")
+    ap.add_argument("--bootstrap", type=int, help="number of resamples (default from the configuration)")
+    args = ap.parse_args()
+    cfg = common.load_config()
+    if args.agent not in cfg["metrics"]["agent_order"]:
+        sys.exit(f"Unknown agent {args.agent!r}; use one of {cfg['metrics']['agent_order']}.")
+    out = common.resolve_path(cfg, "analysis_dir") / args.agent / args.eval_role
+    out.mkdir(parents=True, exist_ok=True)
+    src = common.PIPELINE_ROOT / "src"
+    metrics = [sys.executable, str(src / "metrics.py"), "--agent", args.agent, "--eval-role", args.eval_role,
+               "--out", str(out / "metrics.json")]
+    if args.bootstrap is not None:
+        metrics += ["--bootstrap", str(args.bootstrap)]
+    if subprocess.run(metrics).returncode:
+        sys.exit(1)
+    tag = args.agent if args.eval_role == "test" else f"{args.agent}, trial (code check only)"
+    plots = [sys.executable, str(src / "plots.py"), "--report", str(out / "metrics.json"), "--tag", tag,
+             "--out", str(out / "figures"), "--flat"]
+    if subprocess.run(plots).returncode:
+        sys.exit(1)
+    print(f"\nResults folder: {out.relative_to(common.PIPELINE_ROOT)}")
+    print(f"  open {out.relative_to(common.PIPELINE_ROOT)}/figures/index.html in a browser to see every figure")
+
+
+if __name__ == "__main__":
+    main()
