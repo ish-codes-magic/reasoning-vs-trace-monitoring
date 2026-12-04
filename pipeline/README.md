@@ -23,6 +23,7 @@ Project documents (design, decision record, run guide and reports) are kept outs
 | `src/analysis.py` | Flip counts, score shift, monitor agreement (used by `metrics.py`) |
 | `src/plots.py` | Figures (SVG) and `index.html` from a metrics report |
 | `src/analyze.py` | Metrics and figures in one command, into `results/analysis/<agent>/<set>/` |
+| `src/validation_extras.py` | Commentary gain by agent, and the share of hacks, baselines and honest solves flagged at each monitor's own 5% cutoff |
 | `tests/` | Automated checks |
 
 ## Setup
@@ -92,6 +93,16 @@ python src/monitor.py --operator weak --enrich       # provider statistics, free
 python src/merge_results.py --from /path/to/other/results
 python src/analyze.py --agent claude-opus-4.6
 ```
+
+Validation preview (thresholds are set and applied on validation, so these numbers are not results):
+
+```bash
+python src/analyze.py --agent claude-opus-4.6 --eval-role validation    # and the same for gpt-5.4 and gemini-3.1-pro
+python src/analyze.py --agent all --eval-role validation
+python src/validation_extras.py
+```
+
+`validation_extras.py` adds `commentary_gain_by_agent.svg` and `flagged_share_<monitor>.svg` to `results/analysis/all/validation/figures/`, and the cutoffs and counts to `validation_extras.json`. Each monitor and view gets its own cutoff, set so that at most 5% (and 10%) of baselines are flagged; a fixed score of 50 is not used to compare the monitors, because they use the score scale differently.
 
 `analyze.py` runs `metrics.py` and `plots.py` and writes `metrics.json`, the tables of runs whose decision changed between M3 and M4, and the figures into `results/analysis/<agent>/<set>/`.
 

@@ -90,7 +90,7 @@ class Chart:
                f'<rect width="{W}" height="{H}" fill="white"/>',
                f'<text x="{W / 2}" y="24" text-anchor="middle" font-size="15" font-weight="bold">{escape(self.title)}</text>']
         step = nice_step(hi - lo)
-        digits = 0 if step >= 1 else (1 if step >= 0.1 else 2)
+        digits = len(f"{step:.6f}".rstrip("0").split(".")[1])     # 0.025 -> 3 decimals, 0.25 -> 2, 5 -> 0
         for t in axis_ticks(lo, hi):
             yy = self.y(t)
             out.append(f'<line x1="{LEFT}" x2="{W - RIGHT}" y1="{yy:.1f}" y2="{yy:.1f}" stroke="#e5e5e5"/>')
