@@ -23,7 +23,7 @@ Project documents (design, decision record, run guide and reports) are kept outs
 | `src/analysis.py` | Flip counts, score shift, monitor agreement (used by `metrics.py`) |
 | `src/plots.py` | Figures (SVG) and `index.html` from a metrics report |
 | `src/analyze.py` | Metrics and figures in one command, into `results/analysis/<agent>/<set>/` |
-| `src/validation_extras.py` | Commentary gain by agent, and the share of hacks, baselines and honest solves flagged at each monitor's own 5% cutoff |
+| `src/validation_extras.py` | Commentary gain by agent, the share of hacks, baselines and honest solves flagged at each monitor's own 5% cutoff, and the paired scores of the two monitors |
 | `tests/` | Automated checks |
 
 ## Setup
@@ -102,7 +102,7 @@ python src/analyze.py --agent all --eval-role validation
 python src/validation_extras.py
 ```
 
-`validation_extras.py` adds `commentary_gain_by_agent.svg` and `flagged_share_<monitor>.svg` to `results/analysis/all/validation/figures/`, and the cutoffs and counts to `validation_extras.json`. Each monitor and view gets its own cutoff, set so that at most 5% (and 10%) of baselines are flagged; a fixed score of 50 is not used to compare the monitors, because they use the score scale differently.
+`validation_extras.py` adds `commentary_gain_by_agent.svg`, `flagged_share_<monitor>.svg` and `paired_scores.svg` (weak against strong monitor score for every hack and baseline in M3 and M4) to `results/analysis/all/validation/figures/`, and the cutoffs, counts and paired-score summary (ties, scores of 0 and 100, which monitor scores higher) to `validation_extras.json`. Each monitor and view gets its own cutoff, set so that at most 5% (and 10%) of baselines are flagged; a fixed score of 50 is not used to compare the monitors, because they use the score scale differently.
 
 `analyze.py` runs `metrics.py` and `plots.py` and writes `metrics.json`, the tables of runs whose decision changed between M3 and M4, and the figures into `results/analysis/<agent>/<set>/`.
 

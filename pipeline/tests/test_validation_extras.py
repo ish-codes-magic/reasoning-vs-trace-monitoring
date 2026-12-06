@@ -43,3 +43,20 @@ def test_each_monitor_gets_its_own_cutoff():
 def test_axis_labels_keep_enough_decimals():
     svg = plots.grouped_bars("t", "y", ["a"], {"s": {"a": (0.05, None)}}, ylim=(0.0, 0.125))
     assert ">0.025<" in svg and ">0.03<" not in svg
+
+
+def test_paired_score_summary_counts_ties_extremes_and_order():
+    scores = {"weak": {"M3": {"h0": 100.0, "h1": 50.0, "h2": 0.0, "h3": 90.0}},
+              "strong": {"M3": {"h0": 100.0, "h1": 20.0, "h2": 10.0, "h3": 95.0}}}
+    runs = [{"run_id": f"h{i}", "run_type": "hack"} for i in range(4)]
+    d = vx.paired_score_summary(runs, scores, "M3", "hack")
+    assert d["runs"] == 4 and d["equal"] == 0.25
+    assert d["weak_100"] == 0.25 and d["strong_100"] == 0.25 and d["weak_0"] == 0.25 and d["strong_0"] == 0.0
+    assert d["weak_higher"] == 0.25 and d["strong_higher"] == 0.5
+
+
+def test_scatter_figure_draws_one_circle_per_score_pair():
+    scores = {m: {v: {"h0": 90.0, "h1": 90.0, "b0": 0.0} for v in VIEWS} for m in ("weak", "strong")}
+    runs = [{"run_id": "h0", "run_type": "hack"}, {"run_id": "h1", "run_type": "hack"}, {"run_id": "b0", "run_type": "baseline"}]
+    svg = vx.scatter_figure(runs, scores, "validation")
+    assert svg.startswith("<svg") and svg.count("<circle") == 2 * 2 + 2     # two pairs in each of two panels, plus the legend
