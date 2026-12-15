@@ -12,6 +12,7 @@ on the scores; trial numbers are never results.
 Usage:
     python src/analyze.py --agent claude-opus-4.6
     python src/analyze.py --agent claude-opus-4.6 --eval-role trial --bootstrap 200
+    python src/analyze.py --agent all --eval-role validation      # all agents together; thresholds are set and applied on validation
 """
 from __future__ import annotations
 
@@ -24,24 +25,25 @@ import common
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--agent", required=True)
-    ap.add_argument("--eval-role", default="test", choices=["test", "trial"],
-                    help="test for results; trial only checks the code")
+    ap.add_argument("--agent", required=True, help="an agent model, or all for every agent together")
+    ap.add_argument("--eval-role", default="test", choices=["test", "validation", "trial"],
+                    help="test for results; validation as a preview (thresholds set and applied on validation); trial only checks the code")
     ap.add_argument("--bootstrap", type=int, help="number of resamples (default from the configuration)")
     args = ap.parse_args()
     cfg = common.load_config()
-    if args.agent not in cfg["metrics"]["agent_order"]:
+    if args.agent != "all" and args.agent not in cfg["metrics"]["agent_order"]:
         sys.exit(f"Unknown agent {args.agent!r}; use one of {cfg['metrics']['agent_order']}.")
     out = common.resolve_path(cfg, "analysis_dir") / args.agent / args.eval_role
     out.mkdir(parents=True, exist_ok=True)
     src = common.PIPELINE_ROOT / "src"
-    metrics = [sys.executable, str(src / "metrics.py"), "--agent", args.agent, "--eval-role", args.eval_role,
-               "--out", str(out / "metrics.json")]
+    metrics = [sys.executable, str(src / "metrics.py"), "--eval-role", args.eval_role, "--out", str(out / "metrics.json")]
+    if args.agent != "all":
+        metrics += ["--agent", args.agent]
     if args.bootstrap is not None:
         metrics += ["--bootstrap", str(args.bootstrap)]
     if subprocess.run(metrics).returncode:
         sys.exit(1)
-    tag = args.agent if args.eval_role == "test" else f"{args.agent}, trial (code check only)"
+    tag = {"test": args.agent, "validation": f"{args.agent}, validation (preview)"}.get(args.eval_role, f"{args.agent}, trial (code check only)")
     plots = [sys.executable, str(src / "plots.py"), "--report", str(out / "metrics.json"), "--tag", tag,
              "--out", str(out / "figures"), "--flat"]
     if subprocess.run(plots).returncode:
