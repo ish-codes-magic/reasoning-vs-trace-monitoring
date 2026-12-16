@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">weak monitor: share flagged at 5% false alarms on baselines, validation</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">20</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">40</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">60</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">80</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">100</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="156.7" y="378" text-anchor="middle">Hacks (210)</text>
+<text x="330.0" y="378" text-anchor="middle">Baselines (212)</text>
+<text x="503.3" y="378" text-anchor="middle">Honest solves (38)</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">Runs flagged (%)</text>
+<rect x="87.3" y="177.0" width="62.4" height="183.0" fill="#0072B2"/>
+<rect x="260.7" y="349.8" width="62.4" height="10.2" fill="#0072B2"/>
+<rect x="434.0" y="351.8" width="62.4" height="8.2" fill="#0072B2"/>
+<rect x="156.7" y="57.4" width="62.4" height="302.6" fill="#E69F00"/>
+<rect x="330.0" y="346.8" width="62.4" height="13.2" fill="#E69F00"/>
+<rect x="503.3" y="245.8" width="62.4" height="114.2" fill="#E69F00"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">M3 (cutoff 90)</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">M4 (cutoff 85)</text>
+</svg>

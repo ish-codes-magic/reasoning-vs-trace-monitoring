@@ -34,6 +34,7 @@ import sys
 import threading
 import time
 import urllib.error
+import http.client
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -186,7 +187,8 @@ def request_with_backoff(cfg: dict, method: str, url: str, key: str, body: dict 
             error = f"HTTP {e.code}: {detail}"
             if e.code not in (408, 429, 500, 502, 503, 504):
                 return None, error, time.monotonic() - start
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, OSError, http.client.HTTPException, json.JSONDecodeError) as e:
+            # OSError covers ConnectionResetError, broken pipe and SSL errors; these are retried like any network error
             error = f"network: {e}"
         time.sleep(min(60, 2 ** attempt * 2))
     return None, error, 0.0
@@ -195,7 +197,7 @@ def request_with_backoff(cfg: dict, method: str, url: str, key: str, body: dict 
 def generation_stats(cfg: dict, key: str, gen_id: str) -> dict:
     try:
         return http_json("GET", f'{cfg["monitor"]["api_base"]}/generation?id={gen_id}', key, None, 30).get("data", {})
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+    except (urllib.error.URLError, OSError, http.client.HTTPException, json.JSONDecodeError):
         return {}
 
 

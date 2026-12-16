@@ -204,15 +204,17 @@ def length_baseline(runs, neg_type="baseline", index=None) -> dict:
     return out
 
 
-def cost_table(calls_path: Path) -> dict:
-    """Provider-reported cost and tokens per (monitor, view), summed over all attempts."""
+def cost_table(calls_path: Path, run_ids: set | None = None) -> dict:
+    """Provider-reported cost and tokens per (monitor, view), summed over all attempts.
+
+    With run_ids, only calls of those runs are counted (so a set is costed without the other sets)."""
     agg = defaultdict(lambda: {"calls": 0, "runs": set(), "cost_usd": 0.0, "input_tokens": 0, "output_tokens": 0,
                                "reasoning_tokens": 0, "missing_cost": 0, "latency": []})
     if not calls_path.exists():
         return {}
     for line in calls_path.read_text().splitlines():
         c = json.loads(line)
-        if c.get("dry_run"):
+        if c.get("dry_run") or (run_ids is not None and c["run_id"] not in run_ids):
             continue
         a = agg[(c["monitor"], c["view"])]
         a["calls"] += 1
@@ -346,7 +348,7 @@ def main() -> None:
     report["length_baseline"] = {"baseline": length_baseline(prim(ev_all), "baseline", idx),
                                  "honest": length_baseline(prim(ev_all), "honest", idx),
                                  "baseline, leak excluded": length_baseline(clean(ev_all), "baseline", idx)}
-    report["cost"] = cost_table(common.resolve_path(cfg, "calls_log"))
+    report["cost"] = cost_table(common.resolve_path(cfg, "calls_log"), {r["run_id"] for r in ev_all})
     report["cost_vs_detection"] = cost_vs_detection(report["cost"], A[0])
     scores_csv = Path(args.scores) if args.scores else common.resolve_path(cfg, "scores")
     report["calibration"] = {"all runs": calibration(scores_csv, ev_all), "leak excluded": calibration(scores_csv, clean(ev_all)),
@@ -368,6 +370,9 @@ def add_flips_and_agreement(report: dict, cfg: dict, scores: dict, scores_csv: P
                             val_all: list[dict], clean, B: int | None, out_dir: Path) -> None:
     """Flip counts between views and agreement between the two monitors; writes the flipped-run tables."""
     import analysis
+    # Same rule as the other analyses: only runs with a valid score in every view of every monitor.
+    paired = lambda rs: [r for r in rs if all(r["run_id"] in scores[m][v] for m in report["monitors"] for v in VIEWS)]
+    ev_all, val_all = paired(ev_all), paired(val_all)
     fixed = float(cfg["metrics"]["fixed_threshold"])
     resamples = cfg["metrics"]["bootstrap_resamples"] if B is None else B
     pairs = [("M3", "M4"), ("M1", "M2")]

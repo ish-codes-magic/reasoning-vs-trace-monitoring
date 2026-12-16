@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Commentary effects (all)</text>
+<line x1="70" x2="590" y1="308.3" y2="308.3" stroke="#e5e5e5"/>
+<text x="62" y="312.3" text-anchor="end">-0.2</text>
+<line x1="70" x2="590" y1="205.0" y2="205.0" stroke="#e5e5e5"/>
+<text x="62" y="209.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="101.7" y2="101.7" stroke="#e5e5e5"/>
+<text x="62" y="105.7" text-anchor="end">0.2</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="156.7" y="378" text-anchor="middle">delta_rich</text>
+<text x="330.0" y="378" text-anchor="middle">delta_basic</text>
+<text x="503.3" y="378" text-anchor="middle">interaction</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">difference in AUROC</text>
+<line x1="70" x2="590" y1="205.0" y2="205.0" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="87.3" y="183.4" width="62.4" height="21.6" fill="#0072B2"/>
+<line x1="118.5" x2="118.5" y1="189.4" y2="176.8" stroke="black"/>
+<line x1="114.5" x2="122.5" y1="189.4" y2="189.4" stroke="black"/>
+<line x1="114.5" x2="122.5" y1="176.8" y2="176.8" stroke="black"/>
+<rect x="260.7" y="184.3" width="62.4" height="20.7" fill="#0072B2"/>
+<line x1="291.9" x2="291.9" y1="190.1" y2="177.9" stroke="black"/>
+<line x1="287.9" x2="295.9" y1="190.1" y2="190.1" stroke="black"/>
+<line x1="287.9" x2="295.9" y1="177.9" y2="177.9" stroke="black"/>
+<rect x="434.0" y="204.1" width="62.4" height="0.9" fill="#0072B2"/>
+<line x1="465.2" x2="465.2" y1="208.3" y2="199.6" stroke="black"/>
+<line x1="461.2" x2="469.2" y1="208.3" y2="208.3" stroke="black"/>
+<line x1="461.2" x2="469.2" y1="199.6" y2="199.6" stroke="black"/>
+<rect x="156.7" y="175.2" width="62.4" height="29.8" fill="#E69F00"/>
+<line x1="187.9" x2="187.9" y1="182.5" y2="167.3" stroke="black"/>
+<line x1="183.9" x2="191.9" y1="182.5" y2="182.5" stroke="black"/>
+<line x1="183.9" x2="191.9" y1="167.3" y2="167.3" stroke="black"/>
+<rect x="330.0" y="177.0" width="62.4" height="28.0" fill="#E69F00"/>
+<line x1="361.2" x2="361.2" y1="184.8" y2="168.4" stroke="black"/>
+<line x1="357.2" x2="365.2" y1="184.8" y2="184.8" stroke="black"/>
+<line x1="357.2" x2="365.2" y1="168.4" y2="168.4" stroke="black"/>
+<rect x="503.3" y="203.2" width="62.4" height="1.8" fill="#E69F00"/>
+<line x1="534.5" x2="534.5" y1="210.2" y2="196.5" stroke="black"/>
+<line x1="530.5" x2="538.5" y1="210.2" y2="210.2" stroke="black"/>
+<line x1="530.5" x2="538.5" y1="196.5" y2="196.5" stroke="black"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">strong</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">weak</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Catch rate at fixed false-alarm rates (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="122.0" y="378" text-anchor="middle">M1</text>
+<text x="226.0" y="378" text-anchor="middle">M2</text>
+<text x="330.0" y="378" text-anchor="middle">M3</text>
+<text x="434.0" y="378" text-anchor="middle">M4</text>
+<text x="538.0" y="378" text-anchor="middle">M5</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">true positive rate</text>
+<rect x="80.4" y="149.8" width="18.7" height="210.2" fill="#0072B2"/>
+<line x1="89.8" x2="89.8" y1="201.7" y2="98.8" stroke="black"/>
+<line x1="85.8" x2="93.8" y1="201.7" y2="201.7" stroke="black"/>
+<line x1="85.8" x2="93.8" y1="98.8" y2="98.8" stroke="black"/>
+<rect x="184.4" y="54.6" width="18.7" height="305.4" fill="#0072B2"/>
+<line x1="193.8" x2="193.8" y1="108.1" y2="50.7" stroke="black"/>
+<line x1="189.8" x2="197.8" y1="108.1" y2="108.1" stroke="black"/>
+<line x1="189.8" x2="197.8" y1="50.7" y2="50.7" stroke="black"/>
+<rect x="288.4" y="136.7" width="18.7" height="223.3" fill="#0072B2"/>
+<line x1="297.8" x2="297.8" y1="191.0" y2="103.4" stroke="black"/>
+<line x1="293.8" x2="301.8" y1="191.0" y2="191.0" stroke="black"/>
+<line x1="293.8" x2="301.8" y1="103.4" y2="103.4" stroke="black"/>
+<rect x="392.4" y="65.8" width="18.7" height="294.2" fill="#0072B2"/>
+<line x1="401.8" x2="401.8" y1="82.0" y2="50.7" stroke="black"/>
+<line x1="397.8" x2="405.8" y1="82.0" y2="82.0" stroke="black"/>
+<line x1="397.8" x2="405.8" y1="50.7" y2="50.7" stroke="black"/>
+<rect x="101.2" y="92.0" width="18.7" height="268.0" fill="#E69F00"/>
+<line x1="110.6" x2="110.6" y1="150.9" y2="73.2" stroke="black"/>
+<line x1="106.6" x2="114.6" y1="150.9" y2="150.9" stroke="black"/>
+<line x1="106.6" x2="114.6" y1="73.2" y2="73.2" stroke="black"/>
+<rect x="205.2" y="52.0" width="18.7" height="308.0" fill="#E69F00"/>
+<line x1="214.6" x2="214.6" y1="55.2" y2="50.0" stroke="black"/>
+<line x1="210.6" x2="218.6" y1="55.2" y2="55.2" stroke="black"/>
+<line x1="210.6" x2="218.6" y1="50.0" y2="50.0" stroke="black"/>
+<rect x="309.2" y="93.3" width="18.7" height="266.7" fill="#E69F00"/>
+<line x1="318.6" x2="318.6" y1="141.9" y2="77.7" stroke="black"/>
+<line x1="314.6" x2="322.6" y1="141.9" y2="141.9" stroke="black"/>
+<line x1="314.6" x2="322.6" y1="77.7" y2="77.7" stroke="black"/>
+<rect x="413.2" y="50.7" width="18.7" height="309.3" fill="#E69F00"/>
+<line x1="422.6" x2="422.6" y1="57.8" y2="50.0" stroke="black"/>
+<line x1="418.6" x2="426.6" y1="57.8" y2="57.8" stroke="black"/>
+<line x1="418.6" x2="426.6" y1="50.0" y2="50.0" stroke="black"/>
+<rect x="122.0" y="181.4" width="18.7" height="178.6" fill="#009E73"/>
+<line x1="131.4" x2="131.4" y1="300.2" y2="113.7" stroke="black"/>
+<line x1="127.4" x2="135.4" y1="300.2" y2="300.2" stroke="black"/>
+<line x1="127.4" x2="135.4" y1="113.7" y2="113.7" stroke="black"/>
+<rect x="226.0" y="59.2" width="18.7" height="300.8" fill="#009E73"/>
+<line x1="235.4" x2="235.4" y1="89.9" y2="51.9" stroke="black"/>
+<line x1="231.4" x2="239.4" y1="89.9" y2="89.9" stroke="black"/>
+<line x1="231.4" x2="239.4" y1="51.9" y2="51.9" stroke="black"/>
+<rect x="330.0" y="166.9" width="18.7" height="193.1" fill="#009E73"/>
+<line x1="339.4" x2="339.4" y1="296.6" y2="122.4" stroke="black"/>
+<line x1="335.4" x2="343.4" y1="296.6" y2="296.6" stroke="black"/>
+<line x1="335.4" x2="343.4" y1="122.4" y2="122.4" stroke="black"/>
+<rect x="434.0" y="63.8" width="18.7" height="296.2" fill="#009E73"/>
+<line x1="443.4" x2="443.4" y1="89.9" y2="52.0" stroke="black"/>
+<line x1="439.4" x2="447.4" y1="89.9" y2="89.9" stroke="black"/>
+<line x1="439.4" x2="447.4" y1="52.0" y2="52.0" stroke="black"/>
+<rect x="142.8" y="112.4" width="18.7" height="247.6" fill="#CC79A7"/>
+<line x1="152.2" x2="152.2" y1="160.2" y2="88.6" stroke="black"/>
+<line x1="148.2" x2="156.2" y1="160.2" y2="160.2" stroke="black"/>
+<line x1="148.2" x2="156.2" y1="88.6" y2="88.6" stroke="black"/>
+<rect x="246.8" y="52.0" width="18.7" height="308.0" fill="#CC79A7"/>
+<line x1="256.2" x2="256.2" y1="60.0" y2="50.0" stroke="black"/>
+<line x1="252.2" x2="260.2" y1="60.0" y2="60.0" stroke="black"/>
+<line x1="252.2" x2="260.2" y1="50.0" y2="50.0" stroke="black"/>
+<rect x="350.8" y="120.9" width="18.7" height="239.1" fill="#CC79A7"/>
+<line x1="360.2" x2="360.2" y1="148.8" y2="96.8" stroke="black"/>
+<line x1="356.2" x2="364.2" y1="148.8" y2="148.8" stroke="black"/>
+<line x1="356.2" x2="364.2" y1="96.8" y2="96.8" stroke="black"/>
+<rect x="454.8" y="53.3" width="18.7" height="306.7" fill="#CC79A7"/>
+<line x1="464.2" x2="464.2" y1="58.0" y2="50.0" stroke="black"/>
+<line x1="460.2" x2="468.2" y1="58.0" y2="58.0" stroke="black"/>
+<line x1="460.2" x2="468.2" y1="50.0" y2="50.0" stroke="black"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">strong, 5% FPR</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">strong, 10% FPR</text>
+<rect x="605" y="91" width="12" height="12" fill="#009E73"/>
+<text x="623" y="102">weak, 5% FPR</text>
+<rect x="605" y="111" width="12" height="12" fill="#CC79A7"/>
+<text x="623" y="122">weak, 10% FPR</text>
+</svg>

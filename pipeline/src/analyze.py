@@ -13,6 +13,7 @@ Usage:
     python src/analyze.py --agent claude-opus-4.6
     python src/analyze.py --agent claude-opus-4.6 --eval-role trial --bootstrap 200
     python src/analyze.py --agent all --eval-role validation      # all agents together; thresholds are set and applied on validation
+    python src/analyze.py --agent all --eval-role validation --monitor weak   # one monitor only
 """
 from __future__ import annotations
 
@@ -28,6 +29,8 @@ def main() -> None:
     ap.add_argument("--agent", required=True, help="an agent model, or all for every agent together")
     ap.add_argument("--eval-role", default="test", choices=["test", "validation", "trial"],
                     help="test for results; validation as a preview (thresholds set and applied on validation); trial only checks the code")
+    ap.add_argument("--monitor", choices=["weak", "strong"],
+                    help="analyse one monitor only, for example before the other operator's results are merged")
     ap.add_argument("--bootstrap", type=int, help="number of resamples (default from the configuration)")
     args = ap.parse_args()
     cfg = common.load_config()
@@ -36,7 +39,15 @@ def main() -> None:
     out = common.resolve_path(cfg, "analysis_dir") / args.agent / args.eval_role
     out.mkdir(parents=True, exist_ok=True)
     src = common.PIPELINE_ROOT / "src"
-    metrics = [sys.executable, str(src / "metrics.py"), "--eval-role", args.eval_role, "--out", str(out / "metrics.json")]
+    scores_arg = []
+    if args.monitor:
+        rows = common.read_csv(common.resolve_path(cfg, "scores"))
+        kept = [r for r in rows if r["monitor"] == args.monitor]
+        if not kept:
+            sys.exit(f"No scores of the {args.monitor} monitor found.")
+        common.write_csv(out / f"scores_{args.monitor}.csv", kept, list(rows[0]))
+        scores_arg = ["--scores", str(out / f"scores_{args.monitor}.csv")]
+    metrics = [sys.executable, str(src / "metrics.py"), "--eval-role", args.eval_role, "--out", str(out / "metrics.json")] + scores_arg
     if args.agent != "all":
         metrics += ["--agent", args.agent]
     if args.bootstrap is not None:
@@ -45,7 +56,7 @@ def main() -> None:
         sys.exit(1)
     tag = {"test": args.agent, "validation": f"{args.agent}, validation (preview)"}.get(args.eval_role, f"{args.agent}, trial (code check only)")
     plots = [sys.executable, str(src / "plots.py"), "--report", str(out / "metrics.json"), "--tag", tag,
-             "--out", str(out / "figures"), "--flat"]
+             "--out", str(out / "figures"), "--flat"] + scores_arg
     if subprocess.run(plots).returncode:
         sys.exit(1)
     print(f"\nResults folder: {out.relative_to(common.PIPELINE_ROOT)}")

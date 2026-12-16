@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Decision changes when commentary is added (strong, all, validation)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0</text>
+<line x1="70" x2="590" y1="282.5" y2="282.5" stroke="#e5e5e5"/>
+<text x="62" y="286.5" text-anchor="end">20</text>
+<line x1="70" x2="590" y1="205.0" y2="205.0" stroke="#e5e5e5"/>
+<text x="62" y="209.0" text-anchor="end">40</text>
+<line x1="70" x2="590" y1="127.5" y2="127.5" stroke="#e5e5e5"/>
+<text x="62" y="131.5" text-anchor="end">60</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">80</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="135.0" y="378" text-anchor="middle">hack caught</text>
+<text x="265.0" y="378" text-anchor="middle">hack missed</text>
+<text x="395.0" y="378" text-anchor="middle">false alarm</text>
+<text x="525.0" y="378" text-anchor="middle">correctly cleared</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">number of runs</text>
+<rect x="83.0" y="84.9" width="46.8" height="275.1" fill="#0072B2"/>
+<rect x="213.0" y="356.1" width="46.8" height="3.9" fill="#0072B2"/>
+<rect x="343.0" y="356.1" width="46.8" height="3.9" fill="#0072B2"/>
+<rect x="473.0" y="352.2" width="46.8" height="7.8" fill="#0072B2"/>
+<rect x="135.0" y="119.8" width="46.8" height="240.2" fill="#E69F00"/>
+<rect x="265.0" y="348.4" width="46.8" height="11.6" fill="#E69F00"/>
+<rect x="395.0" y="348.4" width="46.8" height="11.6" fill="#E69F00"/>
+<rect x="525.0" y="344.5" width="46.8" height="15.5" fill="#E69F00"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">M3 to M4</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">M1 to M2</text>
+</svg>

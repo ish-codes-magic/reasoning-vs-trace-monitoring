@@ -200,3 +200,14 @@ def test_cached_answer_reaches_scores_and_scope_folder(tmp_path):
     summary = check.export_scope(cfg, "weak", "gpt-5.4", "trial", rebuild=False)
     assert summary["scored_rows"] == 1 and not summary["complete"]
     assert summary["coverage"]["M1"]["valid"] == {"hack": 1}
+
+
+def test_cost_table_counts_only_the_requested_runs(tmp_path):
+    import json
+    import metrics
+    rows = [{"monitor": "weak", "view": "M1", "run_id": "a", "cost_usd": 1.0},
+            {"monitor": "weak", "view": "M1", "run_id": "b", "cost_usd": 2.0}]
+    path = tmp_path / "calls.jsonl"
+    path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+    assert metrics.cost_table(path)["weak/M1"]["cost_usd"] == pytest.approx(3.0)
+    assert metrics.cost_table(path, {"a"})["weak/M1"]["cost_usd"] == pytest.approx(1.0)

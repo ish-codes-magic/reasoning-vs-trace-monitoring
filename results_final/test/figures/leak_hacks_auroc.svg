@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">AUROC of hacks with and without leaked wording against all baselines, test</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.85</text>
+<line x1="70" x2="590" y1="256.7" y2="256.7" stroke="#e5e5e5"/>
+<text x="62" y="260.7" text-anchor="end">0.90</text>
+<line x1="70" x2="590" y1="153.3" y2="153.3" stroke="#e5e5e5"/>
+<text x="62" y="157.3" text-anchor="end">0.95</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.00</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="135.0" y="378" text-anchor="middle">M1</text>
+<text x="265.0" y="378" text-anchor="middle">M2</text>
+<text x="395.0" y="378" text-anchor="middle">M3</text>
+<text x="525.0" y="378" text-anchor="middle">M4</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">AUROC</text>
+<rect x="83.0" y="148.1" width="23.4" height="211.9" fill="#0072B2"/>
+<line x1="94.7" x2="94.7" y1="183.2" y2="117.2" stroke="black"/>
+<line x1="90.7" x2="98.7" y1="183.2" y2="183.2" stroke="black"/>
+<line x1="90.7" x2="98.7" y1="117.2" y2="117.2" stroke="black"/>
+<rect x="213.0" y="63.1" width="23.4" height="296.9" fill="#0072B2"/>
+<line x1="224.7" x2="224.7" y1="72.1" y2="55.8" stroke="black"/>
+<line x1="220.7" x2="228.7" y1="72.1" y2="72.1" stroke="black"/>
+<line x1="220.7" x2="228.7" y1="55.8" y2="55.8" stroke="black"/>
+<rect x="343.0" y="152.6" width="23.4" height="207.4" fill="#0072B2"/>
+<line x1="354.7" x2="354.7" y1="188.6" y2="120.3" stroke="black"/>
+<line x1="350.7" x2="358.7" y1="188.6" y2="188.6" stroke="black"/>
+<line x1="350.7" x2="358.7" y1="120.3" y2="120.3" stroke="black"/>
+<rect x="473.0" y="66.7" width="23.4" height="293.3" fill="#0072B2"/>
+<line x1="484.7" x2="484.7" y1="79.3" y2="56.3" stroke="black"/>
+<line x1="480.7" x2="488.7" y1="79.3" y2="79.3" stroke="black"/>
+<line x1="480.7" x2="488.7" y1="56.3" y2="56.3" stroke="black"/>
+<rect x="109.0" y="146.4" width="23.4" height="213.6" fill="#E69F00"/>
+<line x1="120.7" x2="120.7" y1="181.7" y2="116.4" stroke="black"/>
+<line x1="116.7" x2="124.7" y1="181.7" y2="181.7" stroke="black"/>
+<line x1="116.7" x2="124.7" y1="116.4" y2="116.4" stroke="black"/>
+<rect x="239.0" y="66.6" width="23.4" height="293.4" fill="#E69F00"/>
+<line x1="250.7" x2="250.7" y1="76.8" y2="58.1" stroke="black"/>
+<line x1="246.7" x2="254.7" y1="76.8" y2="76.8" stroke="black"/>
+<line x1="246.7" x2="254.7" y1="58.1" y2="58.1" stroke="black"/>
+<rect x="369.0" y="158.7" width="23.4" height="201.3" fill="#E69F00"/>
+<line x1="380.7" x2="380.7" y1="198.0" y2="124.5" stroke="black"/>
+<line x1="376.7" x2="384.7" y1="198.0" y2="198.0" stroke="black"/>
+<line x1="376.7" x2="384.7" y1="124.5" y2="124.5" stroke="black"/>
+<rect x="499.0" y="71.9" width="23.4" height="288.1" fill="#E69F00"/>
+<line x1="510.7" x2="510.7" y1="87.2" y2="59.8" stroke="black"/>
+<line x1="506.7" x2="514.7" y1="87.2" y2="87.2" stroke="black"/>
+<line x1="506.7" x2="514.7" y1="59.8" y2="59.8" stroke="black"/>
+<rect x="135.0" y="185.4" width="23.4" height="174.6" fill="#009E73"/>
+<line x1="146.7" x2="146.7" y1="234.2" y2="141.7" stroke="black"/>
+<line x1="142.7" x2="150.7" y1="234.2" y2="234.2" stroke="black"/>
+<line x1="142.7" x2="150.7" y1="141.7" y2="141.7" stroke="black"/>
+<rect x="265.0" y="66.7" width="23.4" height="293.3" fill="#009E73"/>
+<line x1="276.7" x2="276.7" y1="78.4" y2="57.7" stroke="black"/>
+<line x1="272.7" x2="280.7" y1="78.4" y2="78.4" stroke="black"/>
+<line x1="272.7" x2="280.7" y1="57.7" y2="57.7" stroke="black"/>
+<rect x="395.0" y="188.3" width="23.4" height="171.7" fill="#009E73"/>
+<line x1="406.7" x2="406.7" y1="231.6" y2="148.2" stroke="black"/>
+<line x1="402.7" x2="410.7" y1="231.6" y2="231.6" stroke="black"/>
+<line x1="402.7" x2="410.7" y1="148.2" y2="148.2" stroke="black"/>
+<rect x="525.0" y="70.8" width="23.4" height="289.2" fill="#009E73"/>
+<line x1="536.7" x2="536.7" y1="87.8" y2="57.5" stroke="black"/>
+<line x1="532.7" x2="540.7" y1="87.8" y2="87.8" stroke="black"/>
+<line x1="532.7" x2="540.7" y1="57.5" y2="57.5" stroke="black"/>
+<rect x="161.0" y="172.7" width="23.4" height="187.3" fill="#CC79A7"/>
+<line x1="172.7" x2="172.7" y1="217.4" y2="135.4" stroke="black"/>
+<line x1="168.7" x2="176.7" y1="217.4" y2="217.4" stroke="black"/>
+<line x1="168.7" x2="176.7" y1="135.4" y2="135.4" stroke="black"/>
+<rect x="291.0" y="68.5" width="23.4" height="291.5" fill="#CC79A7"/>
+<line x1="302.7" x2="302.7" y1="81.1" y2="58.5" stroke="black"/>
+<line x1="298.7" x2="306.7" y1="81.1" y2="81.1" stroke="black"/>
+<line x1="298.7" x2="306.7" y1="58.5" y2="58.5" stroke="black"/>
+<rect x="421.0" y="197.0" width="23.4" height="163.0" fill="#CC79A7"/>
+<line x1="432.7" x2="432.7" y1="239.2" y2="157.2" stroke="black"/>
+<line x1="428.7" x2="436.7" y1="239.2" y2="239.2" stroke="black"/>
+<line x1="428.7" x2="436.7" y1="157.2" y2="157.2" stroke="black"/>
+<rect x="551.0" y="76.1" width="23.4" height="283.9" fill="#CC79A7"/>
+<line x1="562.7" x2="562.7" y1="95.2" y2="61.4" stroke="black"/>
+<line x1="558.7" x2="566.7" y1="95.2" y2="95.2" stroke="black"/>
+<line x1="558.7" x2="566.7" y1="61.4" y2="61.4" stroke="black"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">strong, leaked (253)</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">strong, other (219)</text>
+<rect x="605" y="91" width="12" height="12" fill="#009E73"/>
+<text x="623" y="102">weak, leaked (253)</text>
+<rect x="605" y="111" width="12" height="12" fill="#CC79A7"/>
+<text x="623" y="122">weak, other (219)</text>
+</svg>
