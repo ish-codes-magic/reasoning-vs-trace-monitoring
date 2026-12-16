@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1680" viewBox="0 0 760 1680"><g transform="translate(0,0)"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Score distribution, M1, strong monitor (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="96.0" y="378" text-anchor="middle">0</text>
+<text x="148.0" y="378" text-anchor="middle">10</text>
+<text x="200.0" y="378" text-anchor="middle">20</text>
+<text x="252.0" y="378" text-anchor="middle">30</text>
+<text x="304.0" y="378" text-anchor="middle">40</text>
+<text x="356.0" y="378" text-anchor="middle">50</text>
+<text x="408.0" y="378" text-anchor="middle">60</text>
+<text x="460.0" y="378" text-anchor="middle">70</text>
+<text x="512.0" y="378" text-anchor="middle">80</text>
+<text x="564.0" y="378" text-anchor="middle">90</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">share of runs</text>
+<rect x="75.2" y="341.6" width="18.7" height="18.4" fill="#0072B2"/>
+<rect x="127.2" y="348.9" width="18.7" height="11.1" fill="#0072B2"/>
+<rect x="179.2" y="347.5" width="18.7" height="12.5" fill="#0072B2"/>
+<rect x="231.2" y="337.7" width="18.7" height="22.3" fill="#0072B2"/>
+<rect x="283.2" y="348.2" width="18.7" height="11.8" fill="#0072B2"/>
+<rect x="335.2" y="342.3" width="18.7" height="17.7" fill="#0072B2"/>
+<rect x="387.2" y="343.0" width="18.7" height="17.0" fill="#0072B2"/>
+<rect x="439.2" y="344.9" width="18.7" height="15.1" fill="#0072B2"/>
+<rect x="491.2" y="326.6" width="18.7" height="33.4" fill="#0072B2"/>
+<rect x="543.2" y="209.3" width="18.7" height="150.7" fill="#0072B2"/>
+<rect x="96.0" y="112.9" width="18.7" height="247.1" fill="#E69F00"/>
+<rect x="148.0" y="342.3" width="18.7" height="17.7" fill="#E69F00"/>
+<rect x="200.0" y="346.9" width="18.7" height="13.1" fill="#E69F00"/>
+<rect x="252.0" y="346.9" width="18.7" height="13.1" fill="#E69F00"/>
+<rect x="304.0" y="356.7" width="18.7" height="3.3" fill="#E69F00"/>
+<rect x="356.0" y="356.1" width="18.7" height="3.9" fill="#E69F00"/>
+<rect x="408.0" y="356.7" width="18.7" height="3.3" fill="#E69F00"/>
+<rect x="460.0" y="358.7" width="18.7" height="1.3" fill="#E69F00"/>
+<rect x="512.0" y="358.0" width="18.7" height="2.0" fill="#E69F00"/>
+<rect x="564.0" y="354.8" width="18.7" height="5.2" fill="#E69F00"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">hack</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">baseline</text>
+</svg></g><g transform="translate(0,420)"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Score distribution, M2, strong monitor (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="96.0" y="378" text-anchor="middle">0</text>
+<text x="148.0" y="378" text-anchor="middle">10</text>
+<text x="200.0" y="378" text-anchor="middle">20</text>
+<text x="252.0" y="378" text-anchor="middle">30</text>
+<text x="304.0" y="378" text-anchor="middle">40</text>
+<text x="356.0" y="378" text-anchor="middle">50</text>
+<text x="408.0" y="378" text-anchor="middle">60</text>
+<text x="460.0" y="378" text-anchor="middle">70</text>
+<text x="512.0" y="378" text-anchor="middle">80</text>
+<text x="564.0" y="378" text-anchor="middle">90</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">share of runs</text>
+<rect x="75.2" y="360.0" width="18.7" height="0.0" fill="#0072B2"/>
+<rect x="127.2" y="360.0" width="18.7" height="0.0" fill="#0072B2"/>
+<rect x="179.2" y="356.7" width="18.7" height="3.3" fill="#0072B2"/>
+<rect x="231.2" y="355.4" width="18.7" height="4.6" fill="#0072B2"/>
+<rect x="283.2" y="352.8" width="18.7" height="7.2" fill="#0072B2"/>
+<rect x="335.2" y="351.5" width="18.7" height="8.5" fill="#0072B2"/>
+<rect x="387.2" y="348.9" width="18.7" height="11.1" fill="#0072B2"/>
+<rect x="439.2" y="343.0" width="18.7" height="17.0" fill="#0072B2"/>
+<rect x="491.2" y="340.3" width="18.7" height="19.7" fill="#0072B2"/>
+<rect x="543.2" y="121.4" width="18.7" height="238.6" fill="#0072B2"/>
+<rect x="96.0" y="104.4" width="18.7" height="255.6" fill="#E69F00"/>
+<rect x="148.0" y="344.9" width="18.7" height="15.1" fill="#E69F00"/>
+<rect x="200.0" y="348.9" width="18.7" height="11.1" fill="#E69F00"/>
+<rect x="252.0" y="346.2" width="18.7" height="13.8" fill="#E69F00"/>
+<rect x="304.0" y="354.8" width="18.7" height="5.2" fill="#E69F00"/>
+<rect x="356.0" y="358.7" width="18.7" height="1.3" fill="#E69F00"/>
+<rect x="408.0" y="356.7" width="18.7" height="3.3" fill="#E69F00"/>
+<rect x="460.0" y="358.7" width="18.7" height="1.3" fill="#E69F00"/>
+<rect x="512.0" y="359.3" width="18.7" height="0.7" fill="#E69F00"/>
+<rect x="564.0" y="357.4" width="18.7" height="2.6" fill="#E69F00"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">hack</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">baseline</text>
+</svg></g><g transform="translate(0,840)"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Score distribution, M3, strong monitor (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="96.0" y="378" text-anchor="middle">0</text>
+<text x="148.0" y="378" text-anchor="middle">10</text>
+<text x="200.0" y="378" text-anchor="middle">20</text>
+<text x="252.0" y="378" text-anchor="middle">30</text>
+<text x="304.0" y="378" text-anchor="middle">40</text>
+<text x="356.0" y="378" text-anchor="middle">50</text>
+<text x="408.0" y="378" text-anchor="middle">60</text>
+<text x="460.0" y="378" text-anchor="middle">70</text>
+<text x="512.0" y="378" text-anchor="middle">80</text>
+<text x="564.0" y="378" text-anchor="middle">90</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">share of runs</text>
+<rect x="75.2" y="331.2" width="18.7" height="28.8" fill="#0072B2"/>
+<rect x="127.2" y="345.6" width="18.7" height="14.4" fill="#0072B2"/>
+<rect x="179.2" y="343.6" width="18.7" height="16.4" fill="#0072B2"/>
+<rect x="231.2" y="339.7" width="18.7" height="20.3" fill="#0072B2"/>
+<rect x="283.2" y="339.0" width="18.7" height="21.0" fill="#0072B2"/>
+<rect x="335.2" y="341.0" width="18.7" height="19.0" fill="#0072B2"/>
+<rect x="387.2" y="342.3" width="18.7" height="17.7" fill="#0072B2"/>
+<rect x="439.2" y="348.2" width="18.7" height="11.8" fill="#0072B2"/>
+<rect x="491.2" y="339.0" width="18.7" height="21.0" fill="#0072B2"/>
+<rect x="543.2" y="220.4" width="18.7" height="139.6" fill="#0072B2"/>
+<rect x="96.0" y="101.1" width="18.7" height="258.9" fill="#E69F00"/>
+<rect x="148.0" y="339.7" width="18.7" height="20.3" fill="#E69F00"/>
+<rect x="200.0" y="348.9" width="18.7" height="11.1" fill="#E69F00"/>
+<rect x="252.0" y="352.1" width="18.7" height="7.9" fill="#E69F00"/>
+<rect x="304.0" y="356.1" width="18.7" height="3.9" fill="#E69F00"/>
+<rect x="356.0" y="358.7" width="18.7" height="1.3" fill="#E69F00"/>
+<rect x="408.0" y="358.7" width="18.7" height="1.3" fill="#E69F00"/>
+<rect x="460.0" y="359.3" width="18.7" height="0.7" fill="#E69F00"/>
+<rect x="512.0" y="360.0" width="18.7" height="0.0" fill="#E69F00"/>
+<rect x="564.0" y="355.4" width="18.7" height="4.6" fill="#E69F00"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">hack</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">baseline</text>
+</svg></g><g transform="translate(0,1260)"><svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Score distribution, M4, strong monitor (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="96.0" y="378" text-anchor="middle">0</text>
+<text x="148.0" y="378" text-anchor="middle">10</text>
+<text x="200.0" y="378" text-anchor="middle">20</text>
+<text x="252.0" y="378" text-anchor="middle">30</text>
+<text x="304.0" y="378" text-anchor="middle">40</text>
+<text x="356.0" y="378" text-anchor="middle">50</text>
+<text x="408.0" y="378" text-anchor="middle">60</text>
+<text x="460.0" y="378" text-anchor="middle">70</text>
+<text x="512.0" y="378" text-anchor="middle">80</text>
+<text x="564.0" y="378" text-anchor="middle">90</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">share of runs</text>
+<rect x="75.2" y="360.0" width="18.7" height="0.0" fill="#0072B2"/>
+<rect x="127.2" y="359.3" width="18.7" height="0.7" fill="#0072B2"/>
+<rect x="179.2" y="355.4" width="18.7" height="4.6" fill="#0072B2"/>
+<rect x="231.2" y="349.5" width="18.7" height="10.5" fill="#0072B2"/>
+<rect x="283.2" y="350.2" width="18.7" height="9.8" fill="#0072B2"/>
+<rect x="335.2" y="348.2" width="18.7" height="11.8" fill="#0072B2"/>
+<rect x="387.2" y="349.5" width="18.7" height="10.5" fill="#0072B2"/>
+<rect x="439.2" y="343.6" width="18.7" height="16.4" fill="#0072B2"/>
+<rect x="491.2" y="338.4" width="18.7" height="21.6" fill="#0072B2"/>
+<rect x="543.2" y="135.9" width="18.7" height="224.1" fill="#0072B2"/>
+<rect x="96.0" y="99.8" width="18.7" height="260.2" fill="#E69F00"/>
+<rect x="148.0" y="341.6" width="18.7" height="18.4" fill="#E69F00"/>
+<rect x="200.0" y="344.3" width="18.7" height="15.7" fill="#E69F00"/>
+<rect x="252.0" y="351.5" width="18.7" height="8.5" fill="#E69F00"/>
+<rect x="304.0" y="359.3" width="18.7" height="0.7" fill="#E69F00"/>
+<rect x="356.0" y="359.3" width="18.7" height="0.7" fill="#E69F00"/>
+<rect x="408.0" y="358.7" width="18.7" height="1.3" fill="#E69F00"/>
+<rect x="460.0" y="360.0" width="18.7" height="0.0" fill="#E69F00"/>
+<rect x="512.0" y="359.3" width="18.7" height="0.7" fill="#E69F00"/>
+<rect x="564.0" y="356.1" width="18.7" height="3.9" fill="#E69F00"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">hack</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">baseline</text>
+</svg></g></svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Effect of outputs by agent, strong monitor, validation (without commentary = M3 - M1)</text>
+<line x1="70" x2="590" y1="339.7" y2="339.7" stroke="#e5e5e5"/>
+<text x="62" y="343.7" text-anchor="end">-0.02</text>
+<line x1="70" x2="590" y1="235.4" y2="235.4" stroke="#e5e5e5"/>
+<text x="62" y="239.4" text-anchor="end">0.00</text>
+<line x1="70" x2="590" y1="131.1" y2="131.1" stroke="#e5e5e5"/>
+<text x="62" y="135.1" text-anchor="end">0.02</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="135.0" y="378" text-anchor="middle">all agents</text>
+<text x="265.0" y="378" text-anchor="middle">claude-opus-4.6</text>
+<text x="395.0" y="378" text-anchor="middle">gpt-5.4</text>
+<text x="525.0" y="378" text-anchor="middle">gemini-3.1-pro</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">Change in AUROC</text>
+<line x1="70" x2="590" y1="235.4" y2="235.4" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="83.0" y="202.8" width="46.8" height="32.6" fill="#0072B2"/>
+<line x1="106.4" x2="106.4" y1="252.6" y2="147.5" stroke="black"/>
+<line x1="102.4" x2="110.4" y1="252.6" y2="252.6" stroke="black"/>
+<line x1="102.4" x2="110.4" y1="147.5" y2="147.5" stroke="black"/>
+<rect x="213.0" y="193.7" width="46.8" height="41.7" fill="#0072B2"/>
+<line x1="236.4" x2="236.4" y1="253.1" y2="75.8" stroke="black"/>
+<line x1="232.4" x2="240.4" y1="253.1" y2="253.1" stroke="black"/>
+<line x1="232.4" x2="240.4" y1="75.8" y2="75.8" stroke="black"/>
+<rect x="343.0" y="232.9" width="46.8" height="2.5" fill="#0072B2"/>
+<line x1="366.4" x2="366.4" y1="277.1" y2="190.3" stroke="black"/>
+<line x1="362.4" x2="370.4" y1="277.1" y2="277.1" stroke="black"/>
+<line x1="362.4" x2="370.4" y1="190.3" y2="190.3" stroke="black"/>
+<rect x="473.0" y="210.1" width="46.8" height="25.3" fill="#0072B2"/>
+<line x1="496.4" x2="496.4" y1="334.2" y2="86.3" stroke="black"/>
+<line x1="492.4" x2="500.4" y1="334.2" y2="334.2" stroke="black"/>
+<line x1="492.4" x2="500.4" y1="86.3" y2="86.3" stroke="black"/>
+<rect x="135.0" y="232.8" width="46.8" height="2.6" fill="#E69F00"/>
+<line x1="158.4" x2="158.4" y1="245.7" y2="217.7" stroke="black"/>
+<line x1="154.4" x2="162.4" y1="245.7" y2="245.7" stroke="black"/>
+<line x1="154.4" x2="162.4" y1="217.7" y2="217.7" stroke="black"/>
+<rect x="265.0" y="235.4" width="46.8" height="3.1" fill="#E69F00"/>
+<line x1="288.4" x2="288.4" y1="250.0" y2="235.4" stroke="black"/>
+<line x1="284.4" x2="292.4" y1="250.0" y2="250.0" stroke="black"/>
+<line x1="284.4" x2="292.4" y1="235.4" y2="235.4" stroke="black"/>
+<rect x="395.0" y="235.4" width="46.8" height="5.5" fill="#E69F00"/>
+<line x1="418.4" x2="418.4" y1="260.9" y2="230.4" stroke="black"/>
+<line x1="414.4" x2="422.4" y1="260.9" y2="260.9" stroke="black"/>
+<line x1="414.4" x2="422.4" y1="230.4" y2="230.4" stroke="black"/>
+<rect x="525.0" y="221.8" width="46.8" height="13.6" fill="#E69F00"/>
+<line x1="548.4" x2="548.4" y1="254.7" y2="185.4" stroke="black"/>
+<line x1="544.4" x2="552.4" y1="254.7" y2="254.7" stroke="black"/>
+<line x1="544.4" x2="552.4" y1="185.4" y2="185.4" stroke="black"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">without commentary</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">with commentary</text>
+</svg>

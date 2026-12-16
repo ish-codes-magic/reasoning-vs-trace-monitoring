@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Agreement between the weak and the strong monitor (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">-0.5</text>
+<line x1="70" x2="590" y1="256.7" y2="256.7" stroke="#e5e5e5"/>
+<text x="62" y="260.7" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="153.3" y2="153.3" stroke="#e5e5e5"/>
+<text x="62" y="157.3" text-anchor="end">0.5</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="135.0" y="378" text-anchor="middle">M1</text>
+<text x="265.0" y="378" text-anchor="middle">M2</text>
+<text x="395.0" y="378" text-anchor="middle">M3</text>
+<text x="525.0" y="378" text-anchor="middle">M4</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">Spearman correlation</text>
+<line x1="70" x2="590" y1="256.7" y2="256.7" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="83.0" y="77.8" width="31.2" height="178.9" fill="#0072B2"/>
+<line x1="98.6" x2="98.6" y1="84.5" y2="72.7" stroke="black"/>
+<line x1="94.6" x2="102.6" y1="84.5" y2="84.5" stroke="black"/>
+<line x1="94.6" x2="102.6" y1="72.7" y2="72.7" stroke="black"/>
+<rect x="213.0" y="117.0" width="31.2" height="139.6" fill="#0072B2"/>
+<line x1="228.6" x2="228.6" y1="129.1" y2="106.1" stroke="black"/>
+<line x1="224.6" x2="232.6" y1="129.1" y2="129.1" stroke="black"/>
+<line x1="224.6" x2="232.6" y1="106.1" y2="106.1" stroke="black"/>
+<rect x="343.0" y="72.4" width="31.2" height="184.3" fill="#0072B2"/>
+<line x1="358.6" x2="358.6" y1="76.9" y2="68.8" stroke="black"/>
+<line x1="354.6" x2="362.6" y1="76.9" y2="76.9" stroke="black"/>
+<line x1="354.6" x2="362.6" y1="68.8" y2="68.8" stroke="black"/>
+<rect x="473.0" y="109.2" width="31.2" height="147.5" fill="#0072B2"/>
+<line x1="488.6" x2="488.6" y1="119.6" y2="99.9" stroke="black"/>
+<line x1="484.6" x2="492.6" y1="119.6" y2="119.6" stroke="black"/>
+<line x1="484.6" x2="492.6" y1="99.9" y2="99.9" stroke="black"/>
+<rect x="117.7" y="92.4" width="31.2" height="164.2" fill="#E69F00"/>
+<line x1="133.3" x2="133.3" y1="101.6" y2="84.8" stroke="black"/>
+<line x1="129.3" x2="137.3" y1="101.6" y2="101.6" stroke="black"/>
+<line x1="129.3" x2="137.3" y1="84.8" y2="84.8" stroke="black"/>
+<rect x="247.7" y="100.2" width="31.2" height="156.4" fill="#E69F00"/>
+<line x1="263.3" x2="263.3" y1="111.8" y2="90.4" stroke="black"/>
+<line x1="259.3" x2="267.3" y1="111.8" y2="111.8" stroke="black"/>
+<line x1="259.3" x2="267.3" y1="90.4" y2="90.4" stroke="black"/>
+<rect x="377.7" y="85.9" width="31.2" height="170.8" fill="#E69F00"/>
+<line x1="393.3" x2="393.3" y1="95.3" y2="78.0" stroke="black"/>
+<line x1="389.3" x2="397.3" y1="95.3" y2="95.3" stroke="black"/>
+<line x1="389.3" x2="397.3" y1="78.0" y2="78.0" stroke="black"/>
+<rect x="507.7" y="88.3" width="31.2" height="168.4" fill="#E69F00"/>
+<line x1="523.3" x2="523.3" y1="97.9" y2="80.1" stroke="black"/>
+<line x1="519.3" x2="527.3" y1="97.9" y2="97.9" stroke="black"/>
+<line x1="519.3" x2="527.3" y1="80.1" y2="80.1" stroke="black"/>
+<rect x="152.3" y="103.6" width="31.2" height="153.0" fill="#009E73"/>
+<line x1="167.9" x2="167.9" y1="130.3" y2="83.9" stroke="black"/>
+<line x1="163.9" x2="171.9" y1="130.3" y2="130.3" stroke="black"/>
+<line x1="163.9" x2="171.9" y1="83.9" y2="83.9" stroke="black"/>
+<rect x="282.3" y="84.8" width="31.2" height="171.8" fill="#009E73"/>
+<line x1="297.9" x2="297.9" y1="102.3" y2="73.4" stroke="black"/>
+<line x1="293.9" x2="301.9" y1="102.3" y2="102.3" stroke="black"/>
+<line x1="293.9" x2="301.9" y1="73.4" y2="73.4" stroke="black"/>
+<rect x="412.3" y="99.1" width="31.2" height="157.6" fill="#009E73"/>
+<line x1="427.9" x2="427.9" y1="124.7" y2="80.2" stroke="black"/>
+<line x1="423.9" x2="431.9" y1="124.7" y2="124.7" stroke="black"/>
+<line x1="423.9" x2="431.9" y1="80.2" y2="80.2" stroke="black"/>
+<rect x="542.3" y="85.9" width="31.2" height="170.8" fill="#009E73"/>
+<line x1="557.9" x2="557.9" y1="103.8" y2="74.1" stroke="black"/>
+<line x1="553.9" x2="561.9" y1="103.8" y2="103.8" stroke="black"/>
+<line x1="553.9" x2="561.9" y1="74.1" y2="74.1" stroke="black"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">hacks</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">baselines</text>
+<rect x="605" y="91" width="12" height="12" fill="#009E73"/>
+<text x="623" y="102">honest solves</text>
+</svg>

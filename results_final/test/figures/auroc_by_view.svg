@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">AUROC by view (all, main run; M5 on validation)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="256.7" y2="256.7" stroke="#e5e5e5"/>
+<text x="62" y="260.7" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="153.3" y2="153.3" stroke="#e5e5e5"/>
+<text x="62" y="157.3" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="122.0" y="378" text-anchor="middle">M1</text>
+<text x="226.0" y="378" text-anchor="middle">M2</text>
+<text x="330.0" y="378" text-anchor="middle">M3</text>
+<text x="434.0" y="378" text-anchor="middle">M4</text>
+<text x="538.0" y="378" text-anchor="middle">M5</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">AUROC</text>
+<line x1="70" x2="590" y1="308.3" y2="308.3" stroke="#888" stroke-dasharray="4 3"/>
+<rect x="80.4" y="74.3" width="37.4" height="285.7" fill="#0072B2"/>
+<line x1="99.1" x2="99.1" y1="82.2" y2="67.4" stroke="black"/>
+<line x1="95.1" x2="103.1" y1="82.2" y2="82.2" stroke="black"/>
+<line x1="95.1" x2="103.1" y1="67.4" y2="67.4" stroke="black"/>
+<rect x="184.4" y="53.7" width="37.4" height="306.3" fill="#0072B2"/>
+<line x1="203.1" x2="203.1" y1="56.0" y2="51.8" stroke="black"/>
+<line x1="199.1" x2="207.1" y1="56.0" y2="56.0" stroke="black"/>
+<line x1="199.1" x2="207.1" y1="51.8" y2="51.8" stroke="black"/>
+<rect x="288.4" y="76.4" width="37.4" height="283.6" fill="#0072B2"/>
+<line x1="307.1" x2="307.1" y1="84.5" y2="69.0" stroke="black"/>
+<line x1="303.1" x2="311.1" y1="84.5" y2="84.5" stroke="black"/>
+<line x1="303.1" x2="311.1" y1="69.0" y2="69.0" stroke="black"/>
+<rect x="392.4" y="54.8" width="37.4" height="305.2" fill="#0072B2"/>
+<line x1="411.1" x2="411.1" y1="58.2" y2="52.1" stroke="black"/>
+<line x1="407.1" x2="415.1" y1="58.2" y2="58.2" stroke="black"/>
+<line x1="407.1" x2="415.1" y1="52.1" y2="52.1" stroke="black"/>
+<rect x="496.4" y="308.9" width="37.4" height="51.1" fill="#0072B2"/>
+<line x1="515.1" x2="515.1" y1="311.1" y2="307.5" stroke="black"/>
+<line x1="511.1" x2="519.1" y1="311.1" y2="311.1" stroke="black"/>
+<line x1="511.1" x2="519.1" y1="307.5" y2="307.5" stroke="black"/>
+<rect x="122.0" y="82.4" width="37.4" height="277.6" fill="#E69F00"/>
+<line x1="140.7" x2="140.7" y1="92.5" y2="73.4" stroke="black"/>
+<line x1="136.7" x2="144.7" y1="92.5" y2="92.5" stroke="black"/>
+<line x1="136.7" x2="144.7" y1="73.4" y2="73.4" stroke="black"/>
+<rect x="226.0" y="54.4" width="37.4" height="305.6" fill="#E69F00"/>
+<line x1="244.7" x2="244.7" y1="57.1" y2="52.2" stroke="black"/>
+<line x1="240.7" x2="248.7" y1="57.1" y2="57.1" stroke="black"/>
+<line x1="240.7" x2="248.7" y1="52.2" y2="52.2" stroke="black"/>
+<rect x="330.0" y="85.6" width="37.4" height="274.4" fill="#E69F00"/>
+<line x1="348.7" x2="348.7" y1="95.0" y2="76.9" stroke="black"/>
+<line x1="344.7" x2="352.7" y1="95.0" y2="95.0" stroke="black"/>
+<line x1="344.7" x2="352.7" y1="76.9" y2="76.9" stroke="black"/>
+<rect x="434.0" y="55.8" width="37.4" height="304.2" fill="#E69F00"/>
+<line x1="452.7" x2="452.7" y1="60.1" y2="52.4" stroke="black"/>
+<line x1="448.7" x2="456.7" y1="60.1" y2="60.1" stroke="black"/>
+<line x1="448.7" x2="456.7" y1="52.4" y2="52.4" stroke="black"/>
+<rect x="538.0" y="308.3" width="37.4" height="51.7" fill="#E69F00"/>
+<line x1="556.7" x2="556.7" y1="308.3" y2="308.2" stroke="black"/>
+<line x1="552.7" x2="560.7" y1="308.3" y2="308.3" stroke="black"/>
+<line x1="552.7" x2="560.7" y1="308.2" y2="308.2" stroke="black"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">strong</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">weak</text>
+</svg>

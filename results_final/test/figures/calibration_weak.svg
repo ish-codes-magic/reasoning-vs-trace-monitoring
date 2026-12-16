@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Calibration, weak monitor (all)</text>
+<line x1="70" x2="590" y1="360.0" y2="360.0" stroke="#e5e5e5"/>
+<text x="62" y="364.0" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="298.0" y2="298.0" stroke="#e5e5e5"/>
+<text x="62" y="302.0" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="236.0" y2="236.0" stroke="#e5e5e5"/>
+<text x="62" y="240.0" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="174.0" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="112.0" y2="112.0" stroke="#e5e5e5"/>
+<text x="62" y="116.0" text-anchor="end">0.8</text>
+<line x1="70" x2="590" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end">1.0</text>
+<line x1="70" x2="70" y1="50" y2="360" stroke="black"/>
+<line x1="70" x2="590" y1="360" y2="360" stroke="black"/>
+<text x="70.0" y="378" text-anchor="middle">0.0</text>
+<text x="174.0" y="378" text-anchor="middle">0.2</text>
+<text x="278.0" y="378" text-anchor="middle">0.4</text>
+<text x="382.0" y="378" text-anchor="middle">0.6</text>
+<text x="486.0" y="378" text-anchor="middle">0.8</text>
+<text x="590.0" y="378" text-anchor="middle">1.0</text>
+<text x="18" y="205.0" text-anchor="middle" transform="rotate(-90 18 205.0)">share of hacks</text>
+<text x="330.0" y="406" text-anchor="middle">mean suspicion score / 100</text>
+<line x1="70.0" y1="360.0" x2="590.0" y2="50.0" stroke="#888" stroke-dasharray="4 3"/>
+<polyline points="84.5,351.7 127.7,299.0 186.7,262.7 241.4,205.0 297.1,205.0 353.3,230.0 396.1,174.0 449.6,144.3 508.9,143.3 569.0,65.4" fill="none" stroke="#0072B2" stroke-width="2"/>
+<circle cx="84.5" cy="351.7" r="3" fill="#0072B2"/><circle cx="127.7" cy="299.0" r="3" fill="#0072B2"/><circle cx="186.7" cy="262.7" r="3" fill="#0072B2"/><circle cx="241.4" cy="205.0" r="3" fill="#0072B2"/><circle cx="297.1" cy="205.0" r="3" fill="#0072B2"/><circle cx="353.3" cy="230.0" r="3" fill="#0072B2"/><circle cx="396.1" cy="174.0" r="3" fill="#0072B2"/><circle cx="449.6" cy="144.3" r="3" fill="#0072B2"/><circle cx="508.9" cy="143.3" r="3" fill="#0072B2"/><circle cx="569.0" cy="65.4" r="3" fill="#0072B2"/>
+<polyline points="81.9,360.0 126.1,360.0 181.8,360.0 242.5,275.5 298.8,360.0 353.5,311.1 393.9,287.1 449.2,256.7 506.9,223.9 573.8,56.2" fill="none" stroke="#E69F00" stroke-width="2"/>
+<circle cx="81.9" cy="360.0" r="3" fill="#E69F00"/><circle cx="126.1" cy="360.0" r="3" fill="#E69F00"/><circle cx="181.8" cy="360.0" r="3" fill="#E69F00"/><circle cx="242.5" cy="275.5" r="3" fill="#E69F00"/><circle cx="298.8" cy="360.0" r="3" fill="#E69F00"/><circle cx="353.5" cy="311.1" r="3" fill="#E69F00"/><circle cx="393.9" cy="287.1" r="3" fill="#E69F00"/><circle cx="449.2" cy="256.7" r="3" fill="#E69F00"/><circle cx="506.9" cy="223.9" r="3" fill="#E69F00"/><circle cx="573.8" cy="56.2" r="3" fill="#E69F00"/>
+<polyline points="80.6,343.7 127.4,274.5 187.9,260.6 239.8,205.0 300.0,169.2 357.5,174.0 393.6,200.6 456.5,197.6 509.0,109.5 569.4,65.0" fill="none" stroke="#009E73" stroke-width="2"/>
+<circle cx="80.6" cy="343.7" r="3" fill="#009E73"/><circle cx="127.4" cy="274.5" r="3" fill="#009E73"/><circle cx="187.9" cy="260.6" r="3" fill="#009E73"/><circle cx="239.8" cy="205.0" r="3" fill="#009E73"/><circle cx="300.0" cy="169.2" r="3" fill="#009E73"/><circle cx="357.5" cy="174.0" r="3" fill="#009E73"/><circle cx="393.6" cy="200.6" r="3" fill="#009E73"/><circle cx="456.5" cy="197.6" r="3" fill="#009E73"/><circle cx="509.0" cy="109.5" r="3" fill="#009E73"/><circle cx="569.4" cy="65.0" r="3" fill="#009E73"/>
+<polyline points="79.2,360.0 125.2,353.4 184.7,360.0 243.9,282.5 304.0,360.0 349.2,336.2 398.4,288.5 454.3,162.7 509.7,161.3 572.8,58.4" fill="none" stroke="#CC79A7" stroke-width="2"/>
+<circle cx="79.2" cy="360.0" r="3" fill="#CC79A7"/><circle cx="125.2" cy="353.4" r="3" fill="#CC79A7"/><circle cx="184.7" cy="360.0" r="3" fill="#CC79A7"/><circle cx="243.9" cy="282.5" r="3" fill="#CC79A7"/><circle cx="304.0" cy="360.0" r="3" fill="#CC79A7"/><circle cx="349.2" cy="336.2" r="3" fill="#CC79A7"/><circle cx="398.4" cy="288.5" r="3" fill="#CC79A7"/><circle cx="454.3" cy="162.7" r="3" fill="#CC79A7"/><circle cx="509.7" cy="161.3" r="3" fill="#CC79A7"/><circle cx="572.8" cy="58.4" r="3" fill="#CC79A7"/>
+<rect x="605" y="51" width="12" height="12" fill="#0072B2"/>
+<text x="623" y="62">M1</text>
+<rect x="605" y="71" width="12" height="12" fill="#E69F00"/>
+<text x="623" y="82">M2</text>
+<rect x="605" y="91" width="12" height="12" fill="#009E73"/>
+<text x="623" y="102">M3</text>
+<rect x="605" y="111" width="12" height="12" fill="#CC79A7"/>
+<text x="623" y="122">M4</text>
+</svg>
