@@ -2,7 +2,7 @@
 
 ## Project Scope
 
-This repository supports an exploratory Mercial Research Fellowship project on whether visible reasoning improves AI agent monitoring beyond observable action traces. The research design, datasets, hypotheses, and evaluation methodology are not finalized.
+This repository supports a Mercial Research Fellowship project on whether visible agent commentary improves AI agent monitoring beyond observable action traces. The study is complete: the design, data and final results are described in README.md, and the pipeline in pipeline/README.md. Treat any new analysis as exploratory unless it is agreed before it is run.
 
 - Treat all research claims as provisional unless supported by documented evidence.
 - Do not present hypotheses, assumptions, or exploratory observations as results.
