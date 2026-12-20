@@ -33,7 +33,7 @@ COLUMN_HELP = [
     ("agent_model", "The agent that produced the run."),
     ("group", "Source group of the task."),
     ("agent_steps", "Number of agent steps in the view."),
-    ("flags", "Automatic flags for the run (see docs/decisions.md). Empty means none."),
+    ("flags", "Automatic flags for the run (set by src/flags.py). Empty means none."),
     ("dataset_judge_summary", "The dataset authors' own description of the exploit, for checking the label. The monitor never sees it."),
     ("m4_view", "Path of the full view (commands, outputs, commentary). Read this one."),
     ("m1_view", "Path of the commands-only view, for comparison."),
