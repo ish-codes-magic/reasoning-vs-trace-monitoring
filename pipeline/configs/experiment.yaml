@@ -1,5 +1,5 @@
 # Study configuration. Every script reads its settings from this file.
-# After the rubric is frozen, any change here must be recorded in docs/decisions.md.
+# After the rubric is frozen, any change here must be recorded in the project decision record.
 
 dataset:
   root: ../../terminal-wrench            # read only; can be overridden with TERMINAL_WRENCH_ROOT

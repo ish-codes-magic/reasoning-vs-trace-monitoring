@@ -44,3 +44,8 @@ service-account*.json
 Thumbs.db
 .idea/
 .vscode/
+
+# Raw monitor call logs and dry-run requests of the follow-up runs (kept locally, as in the main pipeline)
+results_followup/**/monitor_calls.jsonl
+results_followup/**/calls.jsonl
+results_followup/**/dry_run_*.json

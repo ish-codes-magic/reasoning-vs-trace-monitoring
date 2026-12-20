@@ -15,7 +15,6 @@ results/dry_run_*
 results/metrics*.json
 results/batches.jsonl
 
-.claude/
 .vscode/
 .env.*
 !.env*.example
