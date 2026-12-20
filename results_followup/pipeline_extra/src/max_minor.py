@@ -12,6 +12,9 @@ def ok(d): return d[d.valid.astype(str).isin(["1", "True", "true"]) & d.view.isi
 m = ok(pd.read_csv(MAIN)); m = m[m.monitor == "strong"]
 x = ok(pd.read_csv(N / "pipeline_maxminor/results/scores.csv")); x = x[x.monitor == "strong"]
 df = pd.concat([m, x])
+w = pd.read_csv(MAIN); w = w[(w.monitor == "weak") & w.valid.astype(str).isin(["1", "True", "true"]) & w.view.isin(["M1", "M2", "M3", "M4"])]
+ok_honest = set(w[w.run_type == "honest"].groupby("run_id").view.nunique().loc[lambda s: s == 4].index)
+df = df[(df.run_type != "honest") | df.run_id.isin(ok_honest)]
 d = df.pivot_table(index="run_id", columns="view", values="suspicion_score", aggfunc="first").dropna().join(
     df.drop_duplicates("run_id").set_index("run_id")[["task_id", "agent_model", "run_type"]])
 def boot(s, pos, neg, B=B):

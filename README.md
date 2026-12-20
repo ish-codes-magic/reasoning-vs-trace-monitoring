@@ -31,7 +31,7 @@ Two monitors scored every view with the same rubric: a weak monitor (Qwen3.8 Fla
 - Commentary made detection more reliable for every agent and both monitors. With the outputs visible, it raised the area under the ROC curve (AUROC) by 0.058 for the weak monitor and 0.042 for the strong monitor, and at a 5% false-alarm budget the share of hacks caught rose from 62% and 72% to 96% and 95%.
 - Terminal outputs added cost without adding detection, so the weak monitor reading commands and commentary (M2) caught 97% of hacks for about one dollar per 1,000 runs, roughly 4% of the cost of the strong monitor reading everything.
 - Commentary also raised suspicion of honest solves, which shows that part of its value comes from agents stating their intent.
-- In an exploratory follow-up with the weak monitor, commentary helped most with minor exploits that look like ordinary work in the commands, and most of that gain remained after the sentences that state intent were removed.
+- In an exploratory follow-up, commentary helped most with minor exploits that look like ordinary work in the commands. The strong monitor confirmed the gain, and most of it remained for the weak monitor after the sentences that state intent were removed.
 
 The report discusses these results, their limits and the follow-up analyses in full.
 
@@ -41,7 +41,7 @@ The report discusses these results, their limits and the follow-up analyses in f
 |---|---|
 | `pipeline/` | The study code: run selection, view construction, monitor scoring, metrics, figures and tests. See [`pipeline/README.md`](pipeline/README.md). |
 | `results_final/` | The saved monitor scores, metrics and figures of the validation and test sets, the run log with costs, the leak and role-wording flags, and the completed human review sheet. |
-| `results_followup/` | Exploratory follow-up runs made after the main analysis was frozen (all honest solves, minor exploits and the stated-intent check). See [`results_followup/README.md`](results_followup/README.md). |
+| `results_followup/` | Exploratory follow-up runs made after the main analysis was frozen (all honest solves, minor exploits with both monitors, the stated-intent check, early detection and a generic rubric). See [`results_followup/README.md`](results_followup/README.md). |
 | `report_build/` | Scripts that produce the report figures and the internal study reports from the saved results. |
 | `reports/` | The final report as a PDF. |
 

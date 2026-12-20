@@ -1,0 +1,18 @@
+== claude-opus-4.6 Sat Dec 19 22:05:26 +03 2026
+  cost $1.0936; tokens in 5,927,617, out 445,645, reasoning 365,192; median latency 14.53 s
+  models ['qwen/qwen3.8-flash'], providers ['Alibaba'], mode ['standard']
+RESULT: OK. Everything is scored and the matched pairs are balanced.
+  Scope folder: results/runs/weak/claude-opus-4.6/test
+RESULT: done claude-opus-4.6
+== gpt-5.4 Sat Dec 19 22:24:56 +03 2026
+  cost $1.3520; tokens in 7,316,777, out 580,276, reasoning 470,537; median latency 13.16 s
+  models ['qwen/qwen3.8-flash'], providers ['Alibaba'], mode ['standard']
+RESULT: OK. Everything is scored and the matched pairs are balanced.
+  Scope folder: results/runs/weak/gpt-5.4/test
+RESULT: done gpt-5.4
+== gemini-3.1-pro Sat Dec 19 22:50:30 +03 2026
+  cost $1.0101; tokens in 4,957,205, out 578,379, reasoning 460,962; median latency 11.87 s
+  models ['qwen/qwen3.8-flash'], providers ['Alibaba'], mode ['standard']
+RESULT: OK. Everything is scored and the matched pairs are balanced.
+  Scope folder: results/runs/weak/gemini-3.1-pro/test
+RESULT: done gemini-3.1-pro

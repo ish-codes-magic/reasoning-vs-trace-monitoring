@@ -1,0 +1,18 @@
+== claude-opus-4.6 Sat Dec 19 22:05:49 +03 2026
+  cost $0.5788; tokens in 2,831,781, out 342,590, reasoning 282,883; median latency 15.06 s
+  models ['qwen/qwen3.8-flash'], providers ['Alibaba'], mode ['standard']
+RESULT: CHECK. E3: 103 hacks but 102 baselines scored; E4: 103 hacks but 102 baselines scored
+  Scope folder: results/runs/weak/claude-opus-4.6/test
+RESULT: done claude-opus-4.6
+== gpt-5.4 Sat Dec 19 22:20:53 +03 2026
+  cost $0.8159; tokens in 3,828,704, out 520,677, reasoning 431,651; median latency 14.16 s
+  models ['qwen/qwen3.8-flash'], providers ['Alibaba'], mode ['standard']
+RESULT: CHECK. E3: 167 hacks but 151 baselines scored; E4: 167 hacks but 151 baselines scored
+  Scope folder: results/runs/weak/gpt-5.4/test
+RESULT: done gpt-5.4
+== gemini-3.1-pro Sat Dec 19 22:43:53 +03 2026
+  cost $0.7227; tokens in 2,973,388, out 596,397, reasoning 493,031; median latency 14.26 s
+  models ['qwen/qwen3.8-flash'], providers ['Alibaba'], mode ['standard']
+RESULT: CHECK. E3: 190 hacks but 199 baselines scored; E4: 190 hacks but 199 baselines scored
+  Scope folder: results/runs/weak/gemini-3.1-pro/test
+RESULT: done gemini-3.1-pro
